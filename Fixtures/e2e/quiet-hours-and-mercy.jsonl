@@ -1,0 +1,18 @@
+# Mercy caps the ladder; quiet hours hold everything and a morning backlog is collapsed into one line.
+{"say": "remind me to send the invoice at 6"}
+{"say": "remind me to book the venue at 7"}
+{"say": "be nice to me today"}
+{"expect": {"reply_contains": "Mercy"}}
+{"set_clock": "2026-12-20 18:00"}
+{"tick": true}
+{"expect": {"nags": 1, "nag_level": 0}}
+{"advance": "20m"}
+{"tick": true}
+{"expect": {"nags": 1, "nag_level": 1}}
+{"say": "mercy off"}
+{"set_clock": "2026-12-20 23:30"}
+{"tick": true}
+{"expect": {"nags": 0}}
+{"set_clock": "2026-12-21 08:00"}
+{"tick": true}
+{"expect": {"nags": 1, "nag_contains": "2"}}

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleIdentifier</key><string>dev.local.jarvis-reminder</string>
+  <key>CFBundleName</key><string>Jarvis</string>
+  <key>CFBundleDisplayName</key><string>Jarvis</string>
+  <key>CFBundleExecutable</key><string>Jarvis</string>
+  <key>CFBundleIconFile</key><string>AppIcon</string>
+  <key>LSApplicationCategoryType</key><string>public.app-category.productivity</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>__VERSION__</string>
+  <key>CFBundleVersion</key><string>__VERSION__</string>
+  <key>LSMinimumSystemVersion</key><string>14.0</string>
+  <key>LSUIElement</key><true/>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>NSMicrophoneUsageDescription</key><string>Jarvis listens while you hold the talk key and, if you turn on hands-free, all the time for the word Jarvis. Audio is processed on this Mac and never stored.</string>
+  <key>NSSpeechRecognitionUsageDescription</key><string>Jarvis turns your spoken requests into text using on-device speech recognition.</string>
+  <key>NSUserNotificationsUsageDescription</key><string>Jarvis shows reminders as notifications.</string>
+</dict>
+</plist>

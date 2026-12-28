@@ -1,0 +1,12 @@
+# A daily task comes back after completion; the third postponement gets called out.
+{"say": "remind me to take my vitamins every day at 5"}
+{"expect": {"open_task": {"title": "vitamin", "due": "2026-12-20 17:00"}}}
+{"say": "I took my vitamins"}
+{"expect": {"reply_kind": "completed", "open_count": 1}}
+{"expect": {"open_task": {"title": "vitamin", "due": "2026-12-21 17:00"}}}
+{"say": "remind me to send the report at 6"}
+{"say": "push the report to tomorrow at 9"}
+{"say": "push the report to tomorrow at 10"}
+{"say": "move the report to tomorrow at 11"}
+{"expect": {"reply_contains": "postponement number 3"}}
+{"expect": {"open_task": {"title": "report", "due": "2026-12-21 11:00", "slips": 3}}}

@@ -1,0 +1,10 @@
+# Part 2: a new process on the same data still remembers both facts and the task.
+{"expect": {"open_count": 1}}
+{"say": "what do you remember about me"}
+{"expect": {"reply_kind": "recalled", "reply_contains": "Dr Rao"}}
+{"say": "what do you remember about me"}
+{"expect": {"reply_contains": "gym"}}
+{"say": "forget that the gym closes at nine"}
+{"expect": {"reply_kind": "askWhich"}}
+{"say": "yes"}
+{"expect": {"reply_kind": "forgotten"}}

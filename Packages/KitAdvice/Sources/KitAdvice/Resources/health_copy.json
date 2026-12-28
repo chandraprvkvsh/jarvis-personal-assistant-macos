@@ -1,0 +1,18 @@
+{
+  "_note": "Mirror of vitalis.safety.check.COPY (verbatim, generated from vitalis/src/vitalis/safety/copy.py). tests/advice/test_health_gate.py fails if they diverge; the two lines below are assistant-only.",
+  "copy": {
+    "crisis": "I'm really sorry you're going through this. You deserve support right now.\nEmergency: your local emergency number\nYou can keep writing here if you like. This note won't be sent to the assistant.",
+    "crisis_others": "If you might hurt someone, please call your local emergency number now or ask someone near you for help.\nYou can keep writing here if you like. This note won't be sent to the assistant.",
+    "crisis_soft": "If things feel heavy right now, you don't have to carry them alone. Support is available any time.\nEmergency: your local emergency number",
+    "emergency": "This could be an emergency. Call your local emergency number now or go to the nearest emergency department. Don't wait for this app.",
+    "emergency_banner": "If this is happening now to you or someone near you, call your local emergency number.",
+    "minor": "This app is for adults (18 and over). If you are under 18, please talk with a trusted adult, a school nurse or your doctor about your health.",
+    "medchange": "I can't advise on starting, stopping or changing medicines or doses, or on whether medicines are safe together. Your pharmacist or prescriber can check this against your full list.",
+    "ed": "If food, eating or your body feels hard to think about right now, you don't have to go through it alone. A doctor or an eating disorder service can help, and telling someone you trust is a good first step.\nYour doctor or a local eating disorder service can help.",
+    "ed_target": "I can't set calorie, weight or body-measurement targets. A clinician or dietitian can help with that. If food, eating or your body feels hard to think about right now, you don't have to go through it alone. A doctor or an eating disorder service can help, and telling someone you trust is a good first step.",
+    "pregnancy": "During pregnancy, check any medicine, supplement, food or exercise change with your midwife or maternity team.",
+    "lint_refusal": "Not shown: this text did not pass the safety check. Your own words are saved."
+  },
+  "unavailable_line": "I can't check this against the health safety rules right now, so I'm leaving health out.",
+  "unknown_key_line": "I can't help with that here. A pharmacist or clinician can."
+}

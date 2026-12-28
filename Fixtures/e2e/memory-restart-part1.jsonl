@@ -1,0 +1,7 @@
+# Part 1: teach Jarvis, then the process stops.
+{"say": "remember that my dentist is Dr Rao"}
+{"expect": {"reply_kind": "remembered"}}
+{"say": "note that the gym closes at nine"}
+{"expect": {"reply_kind": "remembered"}}
+{"say": "remind me to call the dentist at 5"}
+{"expect": {"reply_kind": "added", "open_count": 1}}

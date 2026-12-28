@@ -1,0 +1,18 @@
+# Two similar tasks: Jarvis must ask which one, never guess. Deletion always needs a yes.
+{"say": "remind me to pay the Acme invoice at 5"}
+{"say": "remind me to chase the Globex invoice at 6"}
+{"expect": {"open_count": 2}}
+{"say": "I did the invoice"}
+{"expect": {"reply_kind": "askWhich", "reply_contains": "Acme", "open_count": 2}}
+{"say": "the first one"}
+{"expect": {"reply_kind": "completed", "open_count": 1}}
+{"say": "delete the Globex thing"}
+{"expect": {"reply_kind": "askWhich", "open_count": 1}}
+{"say": "no"}
+{"expect": {"open_count": 1}}
+{"say": "cancel the Globex invoice"}
+{"expect": {"reply_kind": "askWhich", "open_count": 1}}
+{"say": "yes"}
+{"expect": {"reply_kind": "deleted", "open_count": 0}}
+{"say": "undo"}
+{"expect": {"reply_kind": "undone", "open_count": 1}}

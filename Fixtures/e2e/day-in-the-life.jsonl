@@ -1,0 +1,33 @@
+# A whole day with the real pipeline and a fake clock. Offline parser, so it is deterministic.
+{"say": "remind me to send the invoice at 5 and the board deck by Friday"}
+{"expect": {"open_count": 2}}
+{"expect": {"task": {"title": "invoice", "due": "2026-12-20 17:00"}}}
+{"expect": {"task": {"title": "board deck", "due": "2026-12-25 17:00"}}}
+{"tick": true}
+{"expect": {"nags": 0}}
+{"set_clock": "2026-12-20 17:00"}
+{"tick": true}
+{"expect": {"nags": 1, "nag_level": 0, "nag_contains": "invoice"}}
+{"tick": true}
+{"expect": {"nags": 0}}
+{"advance": "10m"}
+{"tick": true}
+{"expect": {"nag_level": 1}}
+{"advance": "15m"}
+{"tick": true}
+{"expect": {"nag_level": 2}}
+{"advance": "20m"}
+{"tick": true}
+{"expect": {"nag_level": 3}}
+{"say": "I sent the invoice"}
+{"expect": {"reply_kind": "completed", "open_count": 1}}
+{"expect": {"task": {"title": "invoice", "status": "done", "evidence": "I sent the invoice"}}}
+{"say": "undo"}
+{"expect": {"reply_kind": "undone", "open_count": 2}}
+{"say": "I sent the invoice"}
+{"advance": "1h"}
+{"tick": true}
+{"expect": {"nags": 0}}
+{"say": "what's due"}
+{"expect": {"reply_contains": "board deck"}}
+{"expect": {"event": "completed"}}

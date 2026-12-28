@@ -1,0 +1,14 @@
+.build/
+build/
+build.noindex/
+*.app
+.swiftpm/
+.DS_Store
+.env
+.env.*
+*.log
+*.sqlite
+*.db
+*.wav
+__pycache__/
+.venv/

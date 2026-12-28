@@ -1,0 +1,10 @@
+# Part 2: a new process, same data. The task is still there, the nag is not repeated, the ladder continues.
+{"expect": {"open_count": 2}}
+{"tick": true}
+{"expect": {"nags": 0}}
+{"advance": "10m"}
+{"tick": true}
+{"expect": {"nags": 1, "nag_level": 1}}
+{"say": "I sent the invoice"}
+{"expect": {"reply_kind": "completed", "open_count": 1}}
+{"expect": {"task": {"title": "invoice", "status": "done"}}}

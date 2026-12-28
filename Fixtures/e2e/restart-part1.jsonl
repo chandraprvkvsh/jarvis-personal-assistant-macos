@@ -1,0 +1,7 @@
+# Part 1 of a restart test: run, stop the process, then run part 2 against the same data directory.
+{"say": "remind me to send the invoice at 5"}
+{"say": "remind me to renew the passport by Friday"}
+{"expect": {"open_count": 2}}
+{"set_clock": "2026-12-20 17:00"}
+{"tick": true}
+{"expect": {"nags": 1, "nag_level": 0}}
